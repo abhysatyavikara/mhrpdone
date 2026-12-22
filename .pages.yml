@@ -1,0 +1,100 @@
+media:
+  input: images
+  output: images
+  extensions: [jpg, jpeg, png, webp, svg]
+
+content:
+  - name: site
+    label: Pengaturan Situs
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - { name: brand, label: Nama Brand, type: string, required: true }
+      - { name: logo, label: Logo, type: image }
+      - { name: wa_number, label: Nomor WhatsApp (628xxx, tanpa + atau spasi), type: string, required: true }
+      - { name: hero_title, label: Judul Hero, type: string }
+      - { name: hero_text, label: Teks Hero, type: text }
+      - name: belt_words
+        label: Kata di pita merah
+        type: string
+        list: true
+      - { name: about_title, label: Judul Tentang, type: string }
+      - { name: about_text, label: Teks Tentang (nama brand otomatis muncul di depan), type: text }
+      - name: stats
+        label: Statistik
+        type: object
+        list: true
+        fields:
+          - { name: value, label: Angka, type: number }
+          - { name: suffix, label: Akhiran (mis. +), type: string }
+          - { name: label, label: Label, type: string }
+      - { name: portfolio_title, label: Judul Portofolio, type: string }
+      - { name: portfolio_lead, label: Teks Portofolio, type: text }
+      - { name: kategori_title, label: Judul Kategori, type: string }
+      - { name: kategori_lead, label: Teks Kategori, type: text }
+      - name: categories
+        label: Kategori Olahraga
+        type: object
+        list: true
+        fields:
+          - { name: key, label: Kode (huruf kecil, tanpa spasi), type: string }
+          - { name: name, label: Nama, type: string }
+          - name: icon
+            label: Ikon
+            type: select
+            options: { values: [soccer, basket, game, bike, shirt, trophy] }
+          - { name: count_label, label: Label jumlah, type: string }
+          - { name: description, label: Deskripsi, type: text }
+      - { name: testimoni_title, label: Judul Testimoni, type: string }
+      - { name: kontak_title, label: Judul Kontak, type: string }
+      - { name: kontak_lead, label: Teks Kontak, type: text }
+      - name: socials
+        label: Media Sosial
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Nama, type: string }
+          - { name: url, label: URL profil, type: string }
+          - name: icon
+            label: Ikon
+            type: select
+            options: { values: [instagram, tiktok] }
+
+  - name: works
+    label: Portofolio
+    type: file
+    path: data/works.json
+    format: json
+    fields:
+      - name: works
+        label: Karya
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string, required: true }
+          - name: type
+            label: Jenis
+            type: select
+            required: true
+            options: { values: [logo, grafis, jersey] }
+          - { name: sport, label: Kode kategori olahraga (mis. bola), type: string, required: true }
+          - { name: image, label: Gambar, type: image, required: true }
+          - { name: instagram, label: Link postingan Instagram, type: string }
+
+  - name: testimonials
+    label: Testimoni
+    type: file
+    path: data/testimonials.json
+    format: json
+    fields:
+      - name: testimonials
+        label: Testimoni
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Nama, type: string, required: true }
+          - { name: role, label: Peran, type: string }
+          - { name: rating, label: Rating (1-5), type: number, required: true }
+          - { name: quote, label: Kutipan, type: text, required: true }
+          - { name: photo, label: Foto, type: image }

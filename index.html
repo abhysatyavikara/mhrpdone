@@ -68,7 +68,7 @@
             text-decoration: none
         }
         
-        :focus-visible {
+         :focus-visible {
             outline: 3px solid var(--redhi);
             outline-offset: 3px;
             border-radius: 6px
@@ -1891,7 +1891,7 @@
         }
         /* ===== REFINEMENT (identitas tetap: carbon + crimson) ===== */
         
-        :root {
+         :root {
             --sp: clamp(64px, 8vw, 108px);
             --soft: #c6c9d1
         }
@@ -2220,8 +2220,8 @@
         <section class="hero" id="beranda">
             <div class="wrap">
                 <div>
-                    <h1 data-split data-now>SPORTS DESIGN YANG MEMBAWA IDENTITAS TIM</h1>
-                    <p class="rv" data-now>Kami merancang jersey, apparel, dan identitas visual yang merepresentasikan karakter setiap tim, klub, dan komunitas olahraga.</p>
+                    <h1 data-split data-now data-cms="hero_title">SPORTS DESIGN YANG MEMBAWA IDENTITAS TIM.</h1>
+                    <p class="rv" data-now data-cms="hero_text">Kami merancang jersey, apparel, dan identitas visual yang merepresentasikan karakter setiap tim, klub, dan komunitas olahraga.</p>
                     <div class="cta rv" data-now>
                         <a class="btn btn-red" data-mag href="#portofolio">Lihat Karya</a>
                         <a class="btn btn-line wa-link" data-mag href="#" target="_blank" rel="noopener">Diskusikan Proyek</a>
@@ -2261,12 +2261,11 @@
         <section id="tentang">
             <div class="wrap about">
                 <div>
-                    <h2 data-split>Desain yang berangkat dari karakter setiap tim.</h2>
+                    <h2 data-split data-cms="about_title">Desain yang berangkat dari karakter setiap tim.</h2>
                 </div>
                 <div class="rv">
-                    <p class="lead" style="margin-top:0"><span class="bn"></span> Setiap tim punya warna, karakter, dan identitasnya sendiri. Kami menerjemahkan hal tersebut ke dalam desain jersey dan apparel yang sesuai dengan kebutuhan tim. Mulai dari pemilihan warna, pola, penempatan
-                        logo, hingga persiapan file untuk produksi.</p>
-                    <div class="stats">
+                    <p class="lead" style="margin-top:0"><span class="bn"></span> <span data-cms="about_text">Setiap tim punya warna, karakter, dan identitasnya sendiri. Kami menerjemahkan hal tersebut ke dalam desain jersey dan apparel yang sesuai dengan kebutuhan tim. Mulai dari pemilihan warna, pola, penempatan logo, hingga persiapan file untuk produksi.</span></p>
+                    <div class="stats" id="stats">
                         <div><b data-to="80" data-suf="+">0</b><span>klien</span></div>
                         <div><b data-to="100" data-suf="+">0</b><span>karya</span></div>
                     </div>
@@ -2276,9 +2275,9 @@
 
         <section id="portofolio">
             <div class="wrap">
-                <h2 data-split>
+                <h2 data-split data-cms="portfolio_title">
                     Beberapa desain yang pernah kami kerjakan.</h2>
-                <p class="lead rv">Lihat berbagai eksplorasi desain jersey, logo, dan grafis yang kami kerjakan. Setiap karya memiliki pendekatan visual dan karakter yang berbeda.</p>
+                <p class="lead rv" data-cms="portfolio_lead">Lihat berbagai eksplorasi desain jersey, logo, dan grafis yang kami kerjakan. Setiap karya memiliki pendekatan visual dan karakter yang berbeda.</p>
                 <div class="filters" id="filters" role="group" aria-label="Filter portofolio"></div>
                 <div class="grid" id="grid"></div>
                 <p class="empty" id="empty" hidden>Belum ada karya pada kategori ini.</p>
@@ -2292,15 +2291,15 @@
 
         <section class="cats-sec" id="kategori">
             <div class="wrap">
-                <h2 data-split>Desain untuk kebutuhan olahraga.</h2>
-                <p class="lead rv">Klik kategori di bawah untuk melihat karya kami di portofolio.</p>
+                <h2 data-split data-cms="kategori_title">Desain untuk kebutuhan olahraga.</h2>
+                <p class="lead rv" data-cms="kategori_lead">Klik kategori di bawah untuk melihat karya kami di portofolio.</p>
                 <div class="cats rv" id="cats"></div>
             </div>
         </section>
 
         <section id="testimoni">
             <div class="wrap">
-                <h2 data-split>Cerita dari mereka yang pernah bekerja bersama kami.</h2>
+                <h2 data-split data-cms="testimoni_title">Cerita dari mereka yang pernah bekerja bersama kami.</h2>
                 <div class="testi rv">
                     <div class="tq">
                         <svg class="qm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18v-5c0-4 2-6.5 6-7v2.5C8 9 7.5 10.2 7.5 12H10v6zM14 18v-5c0-4 2-6.5 6-7v2.5c-2 .5-2.5 1.7-2.5 3.5H20v6z"/></svg>
@@ -2317,8 +2316,8 @@
 
         <section id="kontak">
             <div class="wrap">
-                <h2 data-split>Punya Rencana Desain untuk Tim Anda?</h2>
-                <p class="lead rv">Isi informasi singkat mengenai kebutuhan desain Anda. Kami akan menerima detailnya melalui WhatsApp.</p>
+                <h2 data-split data-cms="kontak_title">Punya Rencana Desain untuk Tim Anda?</h2>
+                <p class="lead rv" data-cms="kontak_lead">Isi informasi singkat mengenai kebutuhan desain Anda. Kami akan menerima detailnya melalui WhatsApp.</p>
                 <div class="contact">
                     <form id="wa-form" class="rv">
                         <label>Nama / Nama Tim<input name="nama" required autocomplete="name" placeholder="Nama Anda atau nama tim"></label>
@@ -2357,791 +2356,140 @@
     </div>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-    <script>
-        /* ===== GANTI DATA DI SINI ===== */
-        const WA_NUMBER = "6282117717254"; // format internasional, tanpa + atau spasi
-        const BRAND = "MHRP SportDesigner"; // nama perusahaan (ganti di sini, otomatis ikut di seluruh halaman)
-        const LOGO = "logo.png"; // isi dengan alamat gambar logo, mis. "logo.png" (kosong = logo bawaan)
-        const SOCIALS = [{
-            n: "Instagram",
-            u: "https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTA0MjkwOTIyMDcxODQ3?story_media_id=4040189131673190460_62577023189&bqrl=MWlwOXF4NHVpaGpvNQ==",
-            p: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/>'
-        }, {
-            n: "TikTok",
-            u: "https://www.tiktok.com/@mhrp.sportdesigne?_r=1&_t=ZS-9BazN8oY9Zd",
-            p: '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2 4.2 5 4.5"/>'
-        }];
-        const IC = {
-            soccer: '<circle cx="12" cy="12" r="9.5"/><path d="m12 8 3.4 2.5-1.3 4H9.9l-1.3-4zM12 8V2.7M15.4 10.5l5-1.7M14.1 14.5l3 4M9.9 14.5l-3 4M8.6 10.5l-5-1.7"/>',
-            basket: '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5v19M5 5c3 3 3 11 0 14M19 5c-3 3-3 11 0 14"/>',
-            game: '<rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M8 10v4M6 12h4M15.5 11.5h.01M18 13.5h.01"/>',
-            bike: '<circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-8h5l3 8M10 8l2 8H6M14 5h3"/>',
-            shirt: '<path d="M8 3 3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0Z"/>',
-            trophy: '<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 21h8M9.5 18h5"/>'
-        };
-        const svgI = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
-        const CATS = [{
-            k: "bola",
-            n: "Sepak bola/futsal",
-            i: "soccer",
-            count: "100+",
-            d: "Jersey kandang, tandang, dan kiper dengan pola khas klub."
-        }];
-        // Isi img:"nama-file.jpg" untuk memasang foto asli. Kosong = kotak placeholder.
-        // Isi ig:"https://www.instagram.com/p/KODE/" dengan link postingan Instagram karya tersebut.
-        // c = jenis karya: logo / grafis / jersey. k = cabang olahraga (sekarang hanya: bola), dipakai bagian Kategori.
-        const WORKS = [{
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday18.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday17.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday16.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday15.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday14.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday13.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday12.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday11.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday10.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday9.jpg",
-            ig: ""
-        }, {
-            t: "Matchday ",
-            c: "grafis",
-            k: "bola",
-            img: "matchday8.jpg",
-            ig: ""
-        }, {
-            t: "Matchday ",
-            c: "grafis",
-            k: "bola",
-            img: "matchday7.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday6.jpg",
-            ig: ""
-        }, {
-            t: "Matchday ",
-            c: "grafis",
-            k: "bola",
-            img: "matchday5.jpg",
-            ig: ""
-        }, {
-            t: "Matchday",
-            c: "grafis",
-            k: "bola",
-            img: "matchday4.jpg",
-            ig: ""
-        }, {
-            t: "Matchday ",
-            c: "grafis",
-            k: "bola",
-            img: "matchday3.jpg",
-            ig: ""
-        }, {
-            t: "Matchday ",
-            c: "grafis",
-            k: "bola",
-            img: "matchday2.jpg",
-            ig: ""
-        }, {
-            t: "Matchday ",
-            c: "grafis",
-            k: "bola",
-            img: "matchday1.jpg",
-            ig: ""
-        }, {
-            t: "Batavia FC",
-            c: "logo",
-            k: "bola",
-            img: "logo1.jpeg",
-            ig: "https://www.instagram.com/p/Ddp5h4NCcKw/?bqrl=MWNmaWRsMnE0NnM3OA=="
-        }, {
-            t: "Citeureup Raya Bogor",
-            c: "logo",
-            k: "bola",
-            img: "logo2.jpeg",
-            ig: "https://www.instagram.com/p/DUt4A-hEy0S/?dmpr=MTIyeTRsczgzOXZ4Yw=="
-        }, {
-            t: "Borneo Football Academy",
-            c: "logo",
-            k: "bola",
-            img: "logo3.jpeg",
-            ig: "https://www.instagram.com/p/DeBdFttiWds/?gwpx=MWh3dTVocm0zN2VkZA=="
-        }, {
-            t: "HERE WE GO",
-            c: "grafis",
-            k: "bola",
-            img: "grafis1.jpeg",
-            ig: "https://www.instagram.com/p/Dbo14OICWSm/?bqrl=cXpyaGE2dnlldjB4"
-        }, {
-            t: "HERE WE GO",
-            c: "grafis",
-            k: "bola",
-            img: "grafis2.jpeg",
-            ig: "https://www.instagram.com/p/Dbpa47dieZQ/?jplx=NjR2cHZzbnlkYWQ0"
-        }, {
-            t: "HERE WE GO",
-            c: "grafis",
-            k: "bola",
-            img: "grafis3.jpeg",
-            ig: "https://www.instagram.com/p/Dbpe_uSiYQM/?knvt=d205YzBlZHY3bHV2"
-        }, {
-            t: "Jersey Fantasy Bhayangkara PL FC",
-            c: "jersey",
-            k: "bola",
-            img: "jersey1.jpeg",
-            ig: "https://www.instagram.com/p/DdOm2OYE_U9/?fqnt=ODNlajE0aGh1ZWtv"
-        }, {
-            t: "Arema Jersey (MHRP Version) ",
-            c: "jersey",
-            k: "bola",
-            img: "jersey2.jpeg",
-            ig: "https://www.instagram.com/p/DdL7-Quk5vz/?hvrq=MTQ5NDYxdjFxb2Zuag=="
-        }, {
-            t: "Bali UTD Jersey (MHRP Version) ",
-            c: "jersey",
-            k: "bola",
-            img: "jersey3.jpeg",
-            ig: "https://www.instagram.com/p/DdNidVbk-Nv/?avpt=dHRtYXUxcjFscWQy"
-        }];
-        /* ================================ */
-        const $ = s => document.querySelector(s),
-            $$ = s => [...document.querySelectorAll(s)];
-        const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-        /* Lenis smooth scroll (nonaktif jika pengguna memilih reduced motion) */
-        let lenis = null;
-        if (!RM && typeof Lenis !== "undefined") {
-            lenis = new Lenis({
-                duration: 1.15,
-                easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-                smoothWheel: true
-            });
-            lenis.stop(); /* ditahan selama loader tampil, dijalankan di finishL() */
-            setTimeout(() => lenis.start(), 15000); /* pengaman jika loader gagal selesai */
-            const raf = t => {
-                lenis.raf(t);
-                requestAnimationFrame(raf)
-            };
-            requestAnimationFrame(raf);
-            /* swipe horizontal (trackpad) di carousel tetap native */
-            $$("#grid,#tpick").forEach(el => el.addEventListener("wheel", e => {
-                if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) e.stopPropagation()
-            }, {
-                passive: true
-            }));
-        }
-        const goTo = (el, off = -90) => lenis ? lenis.scrollTo(el, {
-            offset: off
-        }) : (el === 0 ? scrollTo({
-            top: 0,
-            behavior: "smooth"
-        }) : el.scrollIntoView({
-            behavior: "smooth"
-        }));
-        /* link anchor (#tentang, #kontak, dst) */
-        document.addEventListener("click", e => {
-            const a = e.target.closest('a[href^="#"]');
-            if (!a) return;
-            const id = a.getAttribute("href");
-            if (id.length < 2) return;
-            const el = document.querySelector(id);
-            if (!el) return;
-            e.preventDefault();
-            id === "#beranda" ? goTo(0, 0) : goTo(el);
-        });
-
-        /* loader: tampil sampai font, halaman, dan scene 3D siap */
-        const LD = $("#loader"),
-            ldBar = $("#ldbar"),
-            ldP = $("#ldp");
-        let glRes;
-        const glReady = new Promise(r => glRes = r);
-        const T0 = performance.now(),
-            MIN = 1100;
-        const winLoad = document.readyState === "complete" ? Promise.resolve() : new Promise(r => addEventListener("load", r, {
-            once: true
-        }));
-        const fontsR = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
-        let ready = false,
-            prog = 0,
-            fin = false;
-        Promise.race([Promise.all([winLoad, fontsR, glReady]), new Promise(r => setTimeout(r, 7000))]).then(() => {
-            setTimeout(() => {
-                ready = true
-            }, Math.max(0, MIN - (performance.now() - T0)))
-        });
-
-        function finishL() {
-            if (fin) return;
-            fin = true;
-            document.documentElement.classList.remove("ld");
-            lenis && lenis.start();
-            LD.classList.add("done");
-            $$("[data-now]").forEach(el => el.classList.add("in"));
-            setTimeout(() => LD.remove(), 1100)
-        }
-        (function lt() {
-            const tg = ready ? 100 : Math.min(88, (performance.now() - T0) / 45);
-            prog += (tg - prog) * .1;
-            ldBar.style.transform = `scaleX(${prog/100})`;
-            ldP.textContent = Math.round(prog) + "%";
-            if (ready && prog > 99.3) {
-                ldBar.style.transform = "scaleX(1)";
-                ldP.textContent = "100%";
-                setTimeout(finishL, 250);
-                return
-            }
-            requestAnimationFrame(lt)
-        })();
-
-        /* tema */
-
-        /* hero 3D: ring ikon olahraga */
-        $("#ring").innerHTML = ["soccer", "shirt", "trophy", "soccer", "shirt", "trophy"].map((k, i) => `<div class="tile" style="--i:${i}">${svgI(k)}</div>`).join("");
-
-        /* spotlight ikut kursor */
-        let sx = -999,
-            sy = -999,
-            spx = sx,
-            spy = sy;
-        const spot = $("#spot");
-        (function sl() {
-            spx += (sx - spx) * .08;
-            spy += (sy - spy) * .08;
-            spot.style.transform = `translate3d(${spx}px,${spy}px,0)`;
-            requestAnimationFrame(sl)
-        })();
-        addEventListener("pointermove", e => {
-            if (e.pointerType === "mouse") {
-                sx = e.clientX;
-                sy = e.clientY
-            }
-        });
-
-        /* hero 3D asli (three.js): bola sepak + ikon aplikasi desain mengorbit dalam satu ruang 3D */
-        function initGL() {
-            const host = $("#scene"),
-                W = host.clientWidth || 400;
-            let R;
-            try {
-                R = new THREE.WebGLRenderer({
-                    antialias: true,
-                    alpha: true
-                })
-            } catch (e) {
-                glRes();
-                return
-            }
-            R.setPixelRatio(Math.min(devicePixelRatio, 2));
-            R.setSize(W, W, false);
-            R.outputEncoding = THREE.sRGBEncoding;
-            host.classList.add("gl3");
-            host.appendChild(R.domElement);
-            const sc = new THREE.Scene(),
-                cam = new THREE.PerspectiveCamera(32, 1, .1, 60);
-            cam.position.set(0, 1.3, 17.5);
-            const col = h => new THREE.Color(h).convertSRGBToLinear();
-
-            /* bola: 12 pentagon + 20 hexagon, jahitan menjorok */
-            const t = (1 + Math.sqrt(5)) / 2;
-            const V = [
-                [-1, t, 0],
-                [1, t, 0],
-                [-1, -t, 0],
-                [1, -t, 0],
-                [0, -1, t],
-                [0, 1, t],
-                [0, -1, -t],
-                [0, 1, -t],
-                [t, 0, -1],
-                [t, 0, 1],
-                [-t, 0, -1],
-                [-t, 0, 1]
-            ].map(a => new THREE.Vector3(...a).normalize());
-            const FI = [0, 11, 5, 0, 5, 1, 0, 1, 7, 0, 7, 10, 0, 10, 11, 1, 5, 9, 5, 11, 4, 11, 10, 2, 10, 7, 6, 7, 1, 8, 3, 9, 4, 3, 4, 2, 3, 2, 6, 3, 6, 8, 3, 8, 9, 4, 9, 5, 2, 4, 11, 6, 2, 10, 8, 6, 7, 9, 8, 1];
-            const F = [];
-            for (let i = 0; i < 60; i += 3) F.push(V[FI[i]].clone().add(V[FI[i + 1]]).add(V[FI[i + 2]]).normalize());
-            const g = new THREE.IcosahedronGeometry(1, 44),
-                P = g.attributes.position,
-                n = P.count,
-                C = new Float32Array(n * 3),
-                p = new THREE.Vector3();
-            const hex = col("#f3f1f0"),
-                pen = col("#e10b2c"),
-                seamC = col("#25262c"),
-                cc = new THREE.Color();
-            for (let i = 0; i < n; i++) {
-                p.fromBufferAttribute(P, i).normalize();
-                let d1 = -2,
-                    d2 = -2,
-                    d3 = -2;
-                for (const v of V) {
-                    const d = v.dot(p);
-                    if (d > d1) d1 = d
-                }
-                for (const f of F) {
-                    const d = f.dot(p);
-                    if (d > d2) {
-                        d3 = d2;
-                        d2 = d
-                    } else if (d > d3) d3 = d
-                }
-                const pt = d1 - d2 - .024,
-                    seam = Math.max(0, 1 - Math.min(Math.abs(pt) / .012, pt < 0 ? (d2 - d3) / .012 : 9));
-                cc.copy(pt > 0 ? pen : hex).lerp(seamC, seam * .9);
-                C[i * 3] = cc.r;
-                C[i * 3 + 1] = cc.g;
-                C[i * 3 + 2] = cc.b;
-                p.multiplyScalar(1 - .02 * seam);
-                P.setXYZ(i, p.x, p.y, p.z);
-            }
-            g.setAttribute("color", new THREE.BufferAttribute(C, 3));
-            g.computeVertexNormals();
-            const ball = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({
-                vertexColors: true,
-                roughness: .35,
-                metalness: .05,
-                clearcoat: 1,
-                clearcoatRoughness: .12
-            }));
-            ball.scale.setScalar(2.3);
-            sc.add(ball);
-
-            /* ikon aplikasi: plat 3D bertepi, ditempeli tekstur */
-            const T = (x, s, sz, f, y = 128, st = "") => {
-                x.font = `${st}900 ${sz}px Manrope,Arial,sans-serif`;
-                x.textAlign = "center";
-                x.textBaseline = "middle";
-                x.fillStyle = f;
-                x.fillText(s, 128, y)
-            };
-            const fr = (x, c) => {
-                x.strokeStyle = c;
-                x.lineWidth = 10;
-                x.strokeRect(24, 24, 208, 208)
-            };
-            const bg = (x, c) => {
-                x.fillStyle = c;
-                x.fillRect(0, 0, 256, 256)
-            };
-            const sh = (x, c, a, b, w, h, r) => {
-                x.fillStyle = c;
-                x.beginPath();
-                x.roundRect ? x.roundRect(a, b, w, h, r) : x.rect(a, b, w, h);
-                x.fill()
-            };
-            const TX = [];
-            const APPS = [
-                x => {
-                    bg(x, "#001e36");
-                    fr(x, "#31a8ff");
-                    T(x, "Ps", 120, "#31a8ff")
-                },
-                x => {
-                    bg(x, "#330000");
-                    fr(x, "#ff9a00");
-                    T(x, "Ai", 120, "#ff9a00")
-                },
-                x => {
-                    const q = x.createLinearGradient(0, 0, 256, 256);
-                    q.addColorStop(0, "#00c4cc");
-                    q.addColorStop(1, "#7d2ae8");
-                    x.fillStyle = q;
-                    x.fillRect(0, 0, 256, 256);
-                    T(x, "Canva", 64, "#fff", 128, "italic ")
-                },
-                x => {
-                    bg(x, "#00a651");
-                    T(x, "Corel", 66, "#fff", 100);
-                    T(x, "DRAW", 66, "#14151a", 160)
-                },
-                x => {
-                    bg(x, "#1e1e1e");
-                    sh(x, "#f24e1e", 78, 53, 50, 50, [25, 0, 0, 25]);
-                    sh(x, "#ff7262", 128, 53, 50, 50, [0, 25, 25, 0]);
-                    sh(x, "#a259ff", 78, 103, 50, 50, [25, 0, 0, 25]);
-                    sh(x, "#1abcfe", 128, 103, 50, 50, 25);
-                    sh(x, "#0acf83", 78, 153, 50, 50, [25, 0, 25, 25])
-                },
-                x => {
-                    bg(x, "#49021f");
-                    fr(x, "#ff3366");
-                    T(x, "Id", 120, "#ff3366")
-                }
-            ];
-            const tex = d => {
-                const c = document.createElement("canvas");
-                c.width = c.height = 256;
-                d(c.getContext("2d"));
-                const q = new THREE.CanvasTexture(c);
-                TX.push([c, d, q]);
-                q.encoding = THREE.sRGBEncoding;
-                q.anisotropy = 4;
-                q.repeat.set(1 / .9, 1 / .9);
-                q.offset.set(.5, .5);
-                return q
-            };
-            const s = new THREE.Shape(),
-                r = .2,
-                a = -.45,
-                b = .45;
-            s.moveTo(a + r, a);
-            s.lineTo(b - r, a);
-            s.quadraticCurveTo(b, a, b, a + r);
-            s.lineTo(b, b - r);
-            s.quadraticCurveTo(b, b, b - r, b);
-            s.lineTo(a + r, b);
-            s.quadraticCurveTo(a, b, a, b - r);
-            s.lineTo(a, a + r);
-            s.quadraticCurveTo(a, a, a + r, a);
-            const pg = new THREE.ExtrudeGeometry(s, {
-                depth: .12,
-                bevelEnabled: true,
-                bevelThickness: .04,
-                bevelSize: .03,
-                bevelSegments: 4,
-                curveSegments: 10
-            });
-            pg.translate(0, 0, -.06);
-            const side = new THREE.MeshStandardMaterial({
-                color: 0xdadde3,
-                roughness: .3,
-                metalness: .7
-            });
-            const orbit = new THREE.Group();
-            orbit.rotation.set(.28, 0, -.08);
-            sc.add(orbit);
-            const spin = new THREE.Group();
-            orbit.add(spin);
-            const plates = APPS.map((d, i) => {
-                const m = new THREE.Mesh(pg, [new THREE.MeshStandardMaterial({
-                    map: tex(d),
-                    roughness: .35,
-                    metalness: .05
-                }), side]);
-                const an = i / APPS.length * Math.PI * 2;
-                m.scale.setScalar(1.4);
-                m.position.set(Math.sin(an) * 4.1, 0, Math.cos(an) * 4.1);
-                m.rotation.y = an;
-                spin.add(m);
-                return m
-            });
-
-            /* gambar ulang nomor punggung setelah font dimuat */
-            document.fonts && document.fonts.ready.then(() => TX.forEach(([c, d, q]) => {
-                const g = c.getContext("2d");
-                g.clearRect(0, 0, 256, 256);
-                d(g);
-                q.needsUpdate = true
-            }));
-
-            /* bayangan kontak di bawah bola */
-            const sc2 = document.createElement("canvas");
-            sc2.width = sc2.height = 128;
-            const sx = sc2.getContext("2d"),
-                gr = sx.createRadialGradient(64, 64, 0, 64, 64, 64);
-            gr.addColorStop(0, "rgba(0,0,0,.55)");
-            gr.addColorStop(1, "rgba(0,0,0,0)");
-            sx.fillStyle = gr;
-            sx.fillRect(0, 0, 128, 128);
-            const shadow = new THREE.Mesh(new THREE.PlaneGeometry(7.4, 7.4), new THREE.MeshBasicMaterial({
-                map: new THREE.CanvasTexture(sc2),
-                transparent: true,
-                depthWrite: false
-            }));
-            shadow.rotation.x = -Math.PI / 2;
-            shadow.position.y = -3.1;
-            sc.add(shadow);
-
-            /* cahaya */
-            sc.add(new THREE.HemisphereLight(0xffffff, 0x2a2a38, .9));
-            const key = new THREE.DirectionalLight(0xffffff, 1.6);
-            key.position.set(4, 6, 8);
-            sc.add(key);
-            const rim = new THREE.PointLight(0xff3d55, 1.8, 30);
-            rim.position.set(-6, -2, 4);
-            sc.add(rim);
-            const rim2 = new THREE.PointLight(0xff7a4d, 1, 30);
-            rim2.position.set(6, -2, -5);
-            sc.add(rim2);
-
-            /* interaksi: seret untuk memutar bola, kursor menggeser kamera */
-            const cv = R.domElement;
-            let drag = false,
-                lx = 0,
-                ly = 0,
-                vy = 0,
-                vx = 0,
-                mx = 0,
-                my = 0,
-                tt = 0,
-                vis = true;
-            cv.addEventListener("pointerdown", e => {
-                drag = true;
-                lx = e.clientX;
-                ly = e.clientY;
-                cv.setPointerCapture(e.pointerId);
-                cv.style.cursor = "grabbing"
-            });
-            cv.addEventListener("pointermove", e => {
-                if (!drag) return;
-                vy = (e.clientX - lx) * .012;
-                vx = (e.clientY - ly) * .012;
-                lx = e.clientX;
-                ly = e.clientY
-            });
-            const up = () => {
-                drag = false;
-                cv.style.cursor = "grab"
-            };
-            cv.addEventListener("pointerup", up);
-            cv.addEventListener("pointercancel", up);
-            addEventListener("pointermove", e => {
-                if (e.pointerType === "mouse") {
-                    mx = e.clientX / innerWidth - .5;
-                    my = e.clientY / innerHeight - .5
-                }
-            });
-            addEventListener("resize", () => R.setSize(host.clientWidth, host.clientWidth, false));
-            new IntersectionObserver(e => vis = e[0].isIntersecting).observe(host);
-            (function tick() {
-                requestAnimationFrame(tick);
-                if (!vis) return;
-                tt += .016;
-                ball.rotation.y += (RM ? 0 : .008) + vy;
-                ball.rotation.x += vx;
-                vy *= .94;
-                vx *= .94;
-                ball.position.y = Math.sin(tt * 1.2) * .15;
-                shadow.scale.setScalar(1 - Math.sin(tt * 1.2) * .05);
-                if (!RM) spin.rotation.y += .007;
-                plates.forEach((m, i) => {
-                    m.position.y = Math.sin(tt * 1.3 + i * 1.7) * .25;
-                    m.rotation.z = Math.sin(tt + i) * .08
-                });
-                cam.position.x += (mx * 4 - cam.position.x) * .06;
-                cam.position.y += (1.2 - my * 3 - cam.position.y) * .06;
-                cam.lookAt(0, 0, 0);
-                R.render(sc, cam);
-                glRes()
-            })();
-        }
-        if (typeof THREE !== "undefined") initGL();
-        else {
-            const sj = document.createElement("script");
-            sj.src = "https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js";
-            sj.onload = initGL;
-            sj.onerror = () => glRes();
-            document.head.appendChild(sj)
-        }
-
-        /* belt */
-        const words = ["Jersey", "Sepak bola", "Futsal", "Logo klub", "Desain grafis", "Sublimasi", "Identitas klub"];
-        const one = words.map(w => `<span>${w}<i></i></span>`).join("");
-        $("#track").innerHTML = one + one + one + one;
-
-        /* portofolio */
-        const BODY = "M60 20 85 10Q100 30 115 10L140 20 190 55 168 95 150 82V205Q100 216 50 205V82L32 95 10 55Z";
-        const PAT = {
-            stripe: a => `<path d="M55 0h20v220H55zM95 0h20v220H95zM135 0h20v220h-20z" fill="${a}" opacity=".9"/>`,
-            slash: a => `<path d="M-20 200 120 0h30L10 220zM40 220 180 20h30L70 220z" fill="${a}" opacity=".9"/>`,
-            chevron: a => `<path d="M0 90l100 40 100-40v26l-100 40L0 116zM0 150l100 40 100-40v20l-100 40L0 170z" fill="${a}" opacity=".9"/>`,
-            wave: a => `<path d="M0 100q25-24 50 0t50 0 50 0 50 0v24q-25-24-50 0t-50 0-50 0-50 0zM0 150q25-24 50 0t50 0 50 0 50 0v24q-25-24-50 0t-50 0-50 0-50 0z" fill="${a}" opacity=".9"/>`
-        };
-        const jersey = (w, i) => {
-            const txt = w.b === "#f4f2f1" ? "#14151a" : "#fff";
-            return `<svg viewBox="0 0 200 220" role="img" aria-label="Desain ${w.t}"><defs><clipPath id="c${i}"><path d="${BODY}"/></clipPath></defs><path d="${BODY}" fill="${w.b}"/><g clip-path="url(#c${i})">${PAT[w.p](w.a)}</g><path d="M85 10Q100 30 115 10" fill="none" stroke="${w.a}" stroke-width="5" stroke-linecap="round"/><text x="100" y="170" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="${w.n.length>1?50:62}" fill="${txt}" stroke="${w.b}" stroke-width="4" paint-order="stroke">${w.n}</text></svg>`
-        };
-        const PH = '<div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg><span>Foto karya</span></div>';
-        const PCATS = [{
-            k: "logo",
-            n: "Logo"
-        }, {
-            k: "grafis",
-            n: "Desain grafis"
-        }, {
-            k: "jersey",
-            n: "Desain jersey"
-        }];
-        const catName = k => PCATS.find(c => c.k === k).n;
-        const grid = $("#grid"),
-            filters = $("#filters");
-        grid.innerHTML = WORKS.map((w, i) => `<article class="work" data-c="${w.c}" data-k="${w.k}"><div class="stage">${w.img?`<img src="${w.img}" alt="Desain ${w.t}" loading="lazy" draggable="false">`:PH}</div><div class="meta"><h3>${w.t}</h3><p>${catName(w.c)}</p></div></article>`).join("");
-function setFilter(k){grid.scrollLeft=0;requestAnimationFrame(updP);$("#empty").hidden=WORKS.some(w=>k==="all"||w.c===k||w.k===k);
- $$("#filters button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));
- $$(".work").forEach((e,i)=>{const show=k==="all"||e.dataset.c===k||e.dataset.k===k;e.hidden=!show;
-  if(show){e.style.animation="none";void e.offsetWidth;e.style.animation="";e.style.animationDelay=(i%6)*60+"ms"}});
-}
-filters.innerHTML=[{k:"all",n:"Semua"},...PCATS].map(c=>`<button type="button" data-k="${c.k}" aria-pressed="${c.k==="all"}">${c.n}<span>${c.k==="all"?WORKS.length:WORKS.filter(w=>w.c===c.k).length}</span></button>`).join("");
-filters.onclick=e=>{const b=e.target.closest("button");if(b)setFilter(b.dataset.k)};
-$$(".work").forEach(el=>{
- el.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;
-  const r=el.getBoundingClientRect();
-  el.style.setProperty("--mx",(e.clientX-r.left)/r.width*100+"%");el.style.setProperty("--my",(e.clientY-r.top)/r.height*100+"%")});
-});
-
-/* kategori */
-$("#cats").innerHTML=CATS.map(c=>`<button type="button" class="cat" data-k="${c.k}">${svgI(c.i)}<div><h3>${c.n}</h3><small>${c.d}</small></div><em>${c.count} karya</em></button>`).join("");
-$("#cats").onclick=e=>{const b=e.target.closest(".cat");if(!b)return;setFilter(b.dataset.k);goTo($("#portofolio"))};
-
-/* kontak & sosmed */
-$("#socials").innerHTML=SOCIALS.map(s=>`<a href="${s.u}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.p}</svg>${s.n}</a>`).join("");
-$("#jenis").innerHTML=CATS.map(c=>`<option>${c.n}</option>`).join("")+"<option>Lainnya</option>";
-const wa=t=>`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(t)}`;
-$$(".wa-link").forEach(a=>a.href=wa(`Halo ${BRAND}, saya ingin konsultasi desain sportswear.`));
-$("#wa-form").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
- window.open(wa(`Halo ${BRAND}, saya ${f.get("nama")}.\nSaya butuh desain: ${f.get("jenis")}.\n${f.get("pesan")||""}`.trim()),"_blank","noopener");$("#fhint").textContent="WhatsApp dibuka di tab baru. Jika tidak terbuka, izinkan pop-up lalu kirim ulang."};
-
-/* nav */
-const nav=$("#nav"),burger=$("#burger");
-function setNav(o){nav.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Tutup menu":"Buka menu")}
-burger.onclick=()=>setNav(!nav.classList.contains("open"));
-$("#menu").onclick=()=>setNav(false);
-document.addEventListener("pointerdown",e=>{if(!nav.contains(e.target))setNav(false)});
-addEventListener("keydown",e=>{if(e.key==="Escape")setNav(false)});
-addEventListener("resize",()=>{if(innerWidth>900)setNav(false)});
-/* detail karya + tombol Lihat di Instagram */
-const lb=$("#lb");let lastF=null,lbT=0;
-function openLB(i){const w=WORKS[i];lastF=document.activeElement;
- $("#lbm").innerHTML=(w.img?`<img src="${w.img}" alt="Desain ${w.t}">`:PH)+`<a class="lb-ig" href="${w.ig||SOCIALS[0].u}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${SOCIALS[0].p}</svg><span>Lihat di Instagram</span></a>`;
- $("#lbt").textContent=w.t;$("#lbc").textContent=catName(w.c);
- clearTimeout(lbT);lb.classList.remove("out");lb.hidden=false;document.body.style.overflow="hidden";lenis&&lenis.stop();$(".lb-x").focus()}
-function closeLB(){if(lb.hidden)return;lb.classList.add("out");document.body.style.overflow="";lenis&&lenis.start();if(lastF)lastF.focus();lbT=setTimeout(()=>{lb.hidden=true;lb.classList.remove("out")},260)}
-$$(".work").forEach(el=>{el.tabIndex=0;el.setAttribute("role","button")});
-grid.addEventListener("click",e=>{const el=e.target.closest(".work");if(el)openLB([...grid.children].indexOf(el))});
-grid.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("work")){e.preventDefault();e.target.click()}});
-lb.addEventListener("click",e=>{if(e.target.closest(".lb-x")||e.target.classList.contains("lb-back"))closeLB()});
-addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.hidden)closeLB()});
-lb.addEventListener("keydown",e=>{if(e.key!=="Tab")return;const f=[...lb.querySelectorAll("button,a")],a=f[0],z=f[f.length-1];
- if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}});
-
-/* panah portofolio */
-const pth=$("#pthumb"),pp=$("#pprev"),pn=$("#pnext");
-function updP(){const w=grid.scrollWidth,c=grid.clientWidth,l=grid.scrollLeft;
- pth.style.width=Math.min(100,c/w*100)+"%";pth.style.left=(l/w*100)+"%";pp.disabled=l<4;pn.disabled=l+c>=w-4}
-const stepP=()=>{const e=grid.querySelector(".work:not([hidden])");return e?e.offsetWidth+(parseFloat(getComputedStyle(grid).columnGap)||14):300};
-pp.onclick=()=>grid.scrollBy({left:-stepP(),behavior:"smooth"});
-pn.onclick=()=>grid.scrollBy({left:stepP(),behavior:"smooth"});
-grid.addEventListener("scroll",updP,{passive:true});addEventListener("resize",updP);updP();
-
-/* testimoni (DATA CONTOH, ganti dengan testimoni klien asli) */
-const TESTI=[
- {n:"Hafiz",r:"Owner Easy Studio Id",s:5,q:"MHRP Sport Designer, punya branding bagus dan design bagus, semoga bisa terus berkembang."},
- {n:"Azhar",r:"streamer mlbb",s:5,q:"Designnya bagus, hargannya ramah. salut buat mhrp sport designer. teruslah berkarya"},
- {n:"R. Asyraf ",r:"Enterpreneur",s:5,q:"Mantap buat mhrp sport designer, saya pribadi berterimakasih banyak atas layanannya,sukses terus."},
- {n:"Bayhaqi",r:"Rakyat biasa",s:5,q:"Makasih ya mhrp sport design, ditanya berapa bintang, saya kasih bintang 5"},
- {n:"khoelul huda",r:"Guru",s:5,q:"Designya bagus dan pengerjaannya cepet, responnya juga fast respon, pokonya bagus dan sukses terus"}];
-const STARP="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z";
-let ti=0;
-$("#tpick").innerHTML=TESTI.map((d,i)=>`<button type="button" class="tp" role="tab" data-i="${i}"><i>${d.img?`<img src="${d.img}" alt="" style="width:100%;height:100%;border-radius:50%;object-fit:cover">`:d.n.split(" ").map(w=>w[0]).slice(0,2).join("")}</i><div><b>${d.n}</b><span>${d.r}</span></div></button>`).join("");
-function showT(i){ti=i;const d=TESTI[i],st=$("#stars"),c=$("#tc");
- st.innerHTML=[1,2,3,4,5].map(k=>`<svg class="st${k<=d.s?" on":""}" style="--i:${k}" viewBox="0 0 24 24" aria-hidden="true"><path d="${STARP}"/></svg>`).join("")+`<b>${d.s.toFixed(1)}</b>`;
- st.setAttribute("aria-label",`Rating ${d.s} dari 5`);
- $("#tbq").textContent=d.q;$("#tn").textContent=d.n;$("#tr").textContent=d.r;
- c.classList.remove("fade");st.classList.remove("go");void c.offsetWidth;c.classList.add("fade");st.classList.add("go");
- const bs=$$(".tp");bs.forEach((b,k)=>b.setAttribute("aria-selected",k===i));
- const p=$("#tpick");if(p.scrollWidth>p.clientWidth)p.scrollTo({left:bs[i].offsetLeft-20,behavior:"smooth"})}
-$("#tpick").onclick=e=>{const b=e.target.closest(".tp");if(b)showT(+b.dataset.i)};
-$("#tpick").addEventListener("animationend",e=>{if(e.animationName==="prog")showT((ti+1)%TESTI.length)});
-showT(0);
-
-$("#yr").textContent=new Date().getFullYear();
-/* menu aktif mengikuti scroll + reveal bertahap portofolio */
-const navSpyL=$$("#menu a[href^='#']");
-const navSpy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navSpyL.forEach(a=>a.getAttribute("href")==="#"+e.target.id?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"))}),{rootMargin:"-45% 0px -50% 0px"});
-["tentang","portofolio","kategori","testimoni","kontak"].forEach(id=>{const el=document.getElementById(id);if(el)navSpy.observe(el)});
-new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){grid.classList.add("in");o.disconnect()}}),{threshold:.1}).observe(grid);
-$$(".work").forEach((el,i)=>el.style.setProperty("--n",i%6));
-document.title=BRAND+" – Desain Grafis Sportswear";
-document.documentElement.style.setProperty("--brand",JSON.stringify(BRAND.toUpperCase()));
-$$(".bn").forEach(e=>e.textContent=BRAND);
-$$(".logo").forEach(a=>{a.setAttribute("aria-label",BRAND);
- a.innerHTML=LOGO?`<img src="${LOGO}" alt="Logo ${BRAND}" class="logo-img">`:`<span class="lg-ph" aria-hidden="true">LOGO</span>${BRAND.toUpperCase()}`});
-
-/* pointer unik: bola yang menggelinding + ekor kecepatan crimson */
-if(matchMedia("(hover:hover) and (pointer:fine)").matches){
- document.documentElement.classList.add("cur");
- const BALL='<svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="#f3f1f0" stroke="#14151a" stroke-width="1.5"/><polygon points="16,10 21.7,14.1 19.5,20.8 12.5,20.8 10.3,14.1" fill="#e10b2c"/><path d="M16 10V2M21.7 14.1l7.3-2.4M19.5 20.8l4.5 6.2M12.5 20.8l-4.5 6.2M10.3 14.1l-7.3-2.4" stroke="#14151a" stroke-width="1.5" fill="none"/></svg>';
- const mk=c=>{const d=document.createElement("div");d.className=c;document.body.appendChild(d);return d};
- const N=7,tr=[...Array(N)].map((_,i)=>{const d=mk("cu trl");d.style.cssText=`--d:${15-i*1.8}px;opacity:${.6-i*.08}`;return d});
- const cu=mk("cu"),sc=document.createElement("div");sc.className="sc";sc.innerHTML=BALL;cu.appendChild(sc);
- const pts=[...Array(N+1)].map(()=>({x:-100,y:-100}));let cx=-100,cy=-100,ang=0;
- addEventListener("pointermove",e=>{cx=e.clientX;cy=e.clientY});
- addEventListener("pointerdown",()=>cu.classList.add("dn"));addEventListener("pointerup",()=>cu.classList.remove("dn"));
- document.addEventListener("pointerover",e=>{cu.classList.toggle("hov",!!e.target.closest("a,button,.work,.cat,canvas,[data-mag]"));cu.classList.toggle("hid",!!e.target.closest("input,textarea"))});
- (function loop(){const h=pts[0],dx=cx-h.x;h.x+=dx*.4;h.y+=(cy-h.y)*.4;if(!RM)ang+=dx*1.6;
-  for(let i=1;i<=N;i++){pts[i].x+=(pts[i-1].x-pts[i].x)*.38;pts[i].y+=(pts[i-1].y-pts[i].y)*.38}
-  cu.style.transform=`translate(${h.x}px,${h.y}px)`;sc.firstChild.style.transform=`rotate(${ang}deg)`;
-  tr.forEach((d,i)=>d.style.transform=`translate(${pts[i+1].x}px,${pts[i+1].y}px)`);
-  requestAnimationFrame(loop)})();
-}
-
-/* animasi: pecah kata, reveal, counter, progress, magnetic */
-$$("[data-split]").forEach(el=>{const t=el.textContent.trim();el.setAttribute("aria-label",t);
- el.innerHTML=t.split(/\s+/).map((w,i)=>`<span class="w" aria-hidden="true"><span style="--d:${i*70}ms">${w}</span></span>`).join(" ")});
-function count(el){const to=+el.dataset.to;if(RM){el.textContent=to;return}
- const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
- e.target.classList.add("in");e.target.querySelectorAll("[data-to]").forEach(count);io.unobserve(e.target)}),{threshold:.2});
-$$("[data-split],.rv").forEach(el=>{if(!el.hasAttribute("data-now"))io.observe(el)});
-/* animasi pembuka hero dijalankan oleh finishL() setelah loader selesai */
-const bar=$("#bar");
-addEventListener("scroll",()=>{const h=document.documentElement;bar.style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`},{passive:true});
-$$("[data-mag]").forEach(b=>{
- b.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||RM)return;const r=b.getBoundingClientRect();
-  b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.3}px)`});
- b.addEventListener("pointerleave",()=>b.style.transform="");
-});
+    <script type="module">
+        /* ===== GANTI DATA DI SINI ===== */ const IC = { soccer: '
+        <circle cx="12" cy="12" r="9.5" />
+        <path d="m12 8 3.4 2.5-1.3 4H9.9l-1.3-4zM12 8V2.7M15.4 10.5l5-1.7M14.1 14.5l3 4M9.9 14.5l-3 4M8.6 10.5l-5-1.7" />', basket: '
+        <circle cx="12" cy="12" r="9.5" />
+        <path d="M2.5 12h19M12 2.5v19M5 5c3 3 3 11 0 14M19 5c-3 3-3 11 0 14" />', game: '
+        <rect x="2.5" y="7" width="19" height="11" rx="5" />
+        <path d="M8 10v4M6 12h4M15.5 11.5h.01M18 13.5h.01" />', bike: '
+        <circle cx="6" cy="16" r="4" />
+        <circle cx="18" cy="16" r="4" />
+        <path d="M6 16l4-8h5l3 8M10 8l2 8H6M14 5h3" />', shirt: '
+        <path d="M8 3 3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0Z" />', trophy: '
+        <path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 21h8M9.5 18h5" />' }; const svgI = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`; // Isi img:"nama-file.jpg" untuk memasang foto asli. Kosong = kotak placeholder.
+        // Isi ig:"https://www.instagram.com/p/KODE/" dengan link postingan Instagram karya tersebut. // c = jenis karya: logo / grafis / jersey. k = cabang olahraga (sekarang hanya: bola), dipakai bagian Kategori. /* ================================
+        */ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)]; const SOC_ICON = { instagram: '
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r=".6" fill="currentColor" />', tiktok: '
+        <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2 4.2 5 4.5" />' }; const J = u => fetch(u, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(u); return r.json(); }); let SITE, WORKS, TESTI; try { const [s, w, ts] = await Promise.all([J("data/site.json"), J("data/works.json"), J("data/testimonials.json")]);
+        SITE = s; WORKS = w.works.map(x => ({ t: x.title, c: x.type, k: x.sport, img: x.image || "", ig: x.instagram || "" })); TESTI = ts.testimonials.map(x => ({ n: x.name, r: x.role || "", s: x.rating, q: x.quote, img: x.photo || "" })); } catch (e)
+        { document.documentElement.classList.remove("ld"); document.getElementById("loader")?.remove(); document.body.innerHTML = '
+        <p style="padding:40px;color:#fff">Gagal memuat konten.</p>'; throw e; } const WA_NUMBER = SITE.wa_number, BRAND = SITE.brand, LOGO = SITE.logo || ""; const SOCIALS = SITE.socials.map(s => ({ n: s.name, u: s.url, p: SOC_ICON[s.icon] })); const CATS = SITE.categories.map(c => ({
+        k: c.key, n: c.name, i: c.icon, count: c.count_label, d: c.description })); $$("[data-cms]").forEach(el => { if (SITE[el.dataset.cms] != null) el.textContent = SITE[el.dataset.cms]; }); $("#stats").innerHTML = SITE.stats.map(s => `
+        <div><b data-to="${s.value}" data-suf="${s.suffix || " "}">0</b><span>${s.label}</span></div>`).join(""); const RM = matchMedia("(prefers-reduced-motion: reduce)").matches; /* Lenis smooth scroll (nonaktif jika pengguna memilih reduced motion) */ let
+        lenis = null; if (!RM && typeof Lenis !== "undefined") { lenis = new Lenis({ duration: 1.15, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true }); lenis.stop(); /* ditahan selama loader tampil, dijalankan di finishL() */
+        setTimeout(() => lenis.start(), 15000); /* pengaman jika loader gagal selesai */ const raf = t => { lenis.raf(t); requestAnimationFrame(raf) }; requestAnimationFrame(raf); /* swipe horizontal (trackpad) di carousel tetap native */ $$("#grid,#tpick").forEach(el
+        => el.addEventListener("wheel", e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) e.stopPropagation() }, { passive: true })); } const goTo = (el, off = -90) => lenis ? lenis.scrollTo(el, { offset: off }) : (el === 0 ? scrollTo({ top: 0, behavior:
+        "smooth" }) : el.scrollIntoView({ behavior: "smooth" })); /* link anchor (#tentang, #kontak, dst) */ document.addEventListener("click", e => { const a = e.target.closest('a[href^="#"]'); if (!a) return; const id = a.getAttribute("href"); if (id.length
+        < 2) return; const el=d ocument.querySelector(id); if (!el) return; e.preventDefault(); id==="#beranda" ? goTo(0, 0) : goTo(el); }); /* loader: tampil sampai font, halaman, dan scene 3D siap */ const LD=$ ( "#loader"), ldBar=$ ( "#ldbar"), ldP=$
+            ( "#ldp"); let glRes; const glReady=n ew Promise(r=> glRes = r); const T0 = performance.now(), MIN = 1100; const winLoad = document.readyState === "complete" ? Promise.resolve() : new Promise(r => addEventListener("load", r, { once: true })); const fontsR = document.fonts && document.fonts.ready
+            ? document.fonts.ready : Promise.resolve(); let ready = false, prog = 0, fin = false; Promise.race([Promise.all([winLoad, fontsR, glReady]), new Promise(r => setTimeout(r, 7000))]).then(() => { setTimeout(() => { ready = true }, Math.max(0,
+            MIN - (performance.now() - T0))) }); function finishL() { if (fin) return; fin = true; document.documentElement.classList.remove("ld"); lenis && lenis.start(); LD.classList.add("done"); $$("[data-now]").forEach(el => el.classList.add("in"));
+            setTimeout(() => LD.remove(), 1100) } (function lt() { const tg = ready ? 100 : Math.min(88, (performance.now() - T0) / 45); prog += (tg - prog) * .1; ldBar.style.transform = `scaleX(${prog/100})`; ldP.textContent = Math.round(prog) + "%";
+            if (ready && prog > 99.3) { ldBar.style.transform = "scaleX(1)"; ldP.textContent = "100%"; setTimeout(finishL, 250); return } requestAnimationFrame(lt) })(); /* tema */ /* hero 3D: ring ikon olahraga */ $("#ring").innerHTML = ["soccer", "shirt",
+            "trophy", "soccer", "shirt", "trophy"].map((k, i) => `
+            <div class="tile" style="--i:${i}">${svgI(k)}</div>`).join(""); /* spotlight ikut kursor */ let sx = -999, sy = -999, spx = sx, spy = sy; const spot = $("#spot"); (function sl() { spx += (sx - spx) * .08; spy += (sy - spy) * .08; spot.style.transform = `translate3d(${spx}px,${spy}px,0)`;
+            requestAnimationFrame(sl) })(); addEventListener("pointermove", e => { if (e.pointerType === "mouse") { sx = e.clientX; sy = e.clientY } }); /* hero 3D asli (three.js): bola sepak + ikon aplikasi desain mengorbit dalam satu ruang 3D */ function
+            initGL() { const host = $("#scene"), W = host.clientWidth || 400; let R; try { R = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch (e) { glRes(); return } R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.setSize(W, W, false);
+            R.outputEncoding = THREE.sRGBEncoding; host.classList.add("gl3"); host.appendChild(R.domElement); const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(32, 1, .1, 60); cam.position.set(0, 1.3, 17.5); const col = h => new THREE.Color(h).convertSRGBToLinear();
+            /* bola: 12 pentagon + 20 hexagon, jahitan menjorok */ const t = (1 + Math.sqrt(5)) / 2; const V = [ [-1, t, 0], [1, t, 0], [-1, -t, 0], [1, -t, 0], [0, -1, t], [0, 1, t], [0, -1, -t], [0, 1, -t], [t, 0, -1], [t, 0, 1], [-t, 0, -1], [-t, 0,
+            1] ].map(a => new THREE.Vector3(...a).normalize()); const FI = [0, 11, 5, 0, 5, 1, 0, 1, 7, 0, 7, 10, 0, 10, 11, 1, 5, 9, 5, 11, 4, 11, 10, 2, 10, 7, 6, 7, 1, 8, 3, 9, 4, 3, 4, 2, 3, 2, 6, 3, 6, 8, 3, 8, 9, 4, 9, 5, 2, 4, 11, 6, 2, 10, 8,
+            6, 7, 9, 8, 1]; const F = []; for (let i = 0; i
+            < 60; i +=3 ) F.push(V[FI[i]].clone().add(V[FI[i + 1]]).add(V[FI[i + 2]]).normalize()); const g=n ew THREE.IcosahedronGeometry(1, 44), P=g .attributes.position, n=P .count, C=n ew Float32Array(n
+                * 3), p=n ew THREE.Vector3(); const hex=c ol( "#f3f1f0"), pen=c ol( "#e10b2c"), seamC=c ol( "#25262c"), cc=n ew THREE.Color(); for (let i=0 ; i < n; i++) { p.fromBufferAttribute(P, i).normalize(); let d1=- 2, d2=- 2, d3=- 2; for (const v of
+                V) { const d=v .dot(p); if (d> d1) d1 = d } for (const f of F) { const d = f.dot(p); if (d > d2) { d3 = d2; d2 = d } else if (d > d3) d3 = d } const pt = d1 - d2 - .024, seam = Math.max(0, 1 - Math.min(Math.abs(pt) / .012, pt
+                < 0 ? (d2 - d3) / .012 : 9)); cc.copy(pt> 0 ? pen : hex).lerp(seamC, seam * .9); C[i * 3] = cc.r; C[i * 3 + 1] = cc.g; C[i * 3 + 2] = cc.b; p.multiplyScalar(1 - .02 * seam); P.setXYZ(i, p.x, p.y, p.z); } g.setAttribute("color", new THREE.BufferAttribute(C, 3)); g.computeVertexNormals();
+                    const ball = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: .35, metalness: .05, clearcoat: 1, clearcoatRoughness: .12 })); ball.scale.setScalar(2.3); sc.add(ball); /* ikon aplikasi: plat 3D bertepi,
+                    ditempeli tekstur */ const T = (x, s, sz, f, y = 128, st = "") => { x.font = `${st}900 ${sz}px Manrope,Arial,sans-serif`; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = f; x.fillText(s, 128, y) }; const fr = (x, c)
+                    => { x.strokeStyle = c; x.lineWidth = 10; x.strokeRect(24, 24, 208, 208) }; const bg = (x, c) => { x.fillStyle = c; x.fillRect(0, 0, 256, 256) }; const sh = (x, c, a, b, w, h, r) => { x.fillStyle = c; x.beginPath(); x.roundRect ? x.roundRect(a,
+                    b, w, h, r) : x.rect(a, b, w, h); x.fill() }; const TX = []; const APPS = [ x => { bg(x, "#001e36"); fr(x, "#31a8ff"); T(x, "Ps", 120, "#31a8ff") }, x => { bg(x, "#330000"); fr(x, "#ff9a00"); T(x, "Ai", 120, "#ff9a00") }, x => { const
+                    q = x.createLinearGradient(0, 0, 256, 256); q.addColorStop(0, "#00c4cc"); q.addColorStop(1, "#7d2ae8"); x.fillStyle = q; x.fillRect(0, 0, 256, 256); T(x, "Canva", 64, "#fff", 128, "italic ") }, x => { bg(x, "#00a651"); T(x, "Corel",
+                    66, "#fff", 100); T(x, "DRAW", 66, "#14151a", 160) }, x => { bg(x, "#1e1e1e"); sh(x, "#f24e1e", 78, 53, 50, 50, [25, 0, 0, 25]); sh(x, "#ff7262", 128, 53, 50, 50, [0, 25, 25, 0]); sh(x, "#a259ff", 78, 103, 50, 50, [25, 0, 0, 25]);
+                    sh(x, "#1abcfe", 128, 103, 50, 50, 25); sh(x, "#0acf83", 78, 153, 50, 50, [25, 0, 25, 25]) }, x => { bg(x, "#49021f"); fr(x, "#ff3366"); T(x, "Id", 120, "#ff3366") } ]; const tex = d => { const c = document.createElement("canvas");
+                    c.width = c.height = 256; d(c.getContext("2d")); const q = new THREE.CanvasTexture(c); TX.push([c, d, q]); q.encoding = THREE.sRGBEncoding; q.anisotropy = 4; q.repeat.set(1 / .9, 1 / .9); q.offset.set(.5, .5); return q }; const s =
+                    new THREE.Shape(), r = .2, a = -.45, b = .45; s.moveTo(a + r, a); s.lineTo(b - r, a); s.quadraticCurveTo(b, a, b, a + r); s.lineTo(b, b - r); s.quadraticCurveTo(b, b, b - r, b); s.lineTo(a + r, b); s.quadraticCurveTo(a, b, a, b - r);
+                    s.lineTo(a, a + r); s.quadraticCurveTo(a, a, a + r, a); const pg = new THREE.ExtrudeGeometry(s, { depth: .12, bevelEnabled: true, bevelThickness: .04, bevelSize: .03, bevelSegments: 4, curveSegments: 10 }); pg.translate(0, 0, -.06);
+                    const side = new THREE.MeshStandardMaterial({ color: 0xdadde3, roughness: .3, metalness: .7 }); const orbit = new THREE.Group(); orbit.rotation.set(.28, 0, -.08); sc.add(orbit); const spin = new THREE.Group(); orbit.add(spin); const
+                    plates = APPS.map((d, i) => { const m = new THREE.Mesh(pg, [new THREE.MeshStandardMaterial({ map: tex(d), roughness: .35, metalness: .05 }), side]); const an = i / APPS.length * Math.PI * 2; m.scale.setScalar(1.4); m.position.set(Math.sin(an)
+                    * 4.1, 0, Math.cos(an) * 4.1); m.rotation.y = an; spin.add(m); return m }); /* gambar ulang nomor punggung setelah font dimuat */ document.fonts && document.fonts.ready.then(() => TX.forEach(([c, d, q]) => { const g = c.getContext("2d");
+                    g.clearRect(0, 0, 256, 256); d(g); q.needsUpdate = true })); /* bayangan kontak di bawah bola */ const sc2 = document.createElement("canvas"); sc2.width = sc2.height = 128; const sx = sc2.getContext("2d"), gr = sx.createRadialGradient(64,
+                    64, 0, 64, 64, 64); gr.addColorStop(0, "rgba(0,0,0,.55)"); gr.addColorStop(1, "rgba(0,0,0,0)"); sx.fillStyle = gr; sx.fillRect(0, 0, 128, 128); const shadow = new THREE.Mesh(new THREE.PlaneGeometry(7.4, 7.4), new THREE.MeshBasicMaterial({
+                    map: new THREE.CanvasTexture(sc2), transparent: true, depthWrite: false })); shadow.rotation.x = -Math.PI / 2; shadow.position.y = -3.1; sc.add(shadow); /* cahaya */ sc.add(new THREE.HemisphereLight(0xffffff, 0x2a2a38, .9)); const
+                    key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(4, 6, 8); sc.add(key); const rim = new THREE.PointLight(0xff3d55, 1.8, 30); rim.position.set(-6, -2, 4); sc.add(rim); const rim2 = new THREE.PointLight(0xff7a4d, 1,
+                    30); rim2.position.set(6, -2, -5); sc.add(rim2); /* interaksi: seret untuk memutar bola, kursor menggeser kamera */ const cv = R.domElement; let drag = false, lx = 0, ly = 0, vy = 0, vx = 0, mx = 0, my = 0, tt = 0, vis = true; cv.addEventListener("pointerdown",
+                    e => { drag = true; lx = e.clientX; ly = e.clientY; cv.setPointerCapture(e.pointerId); cv.style.cursor = "grabbing" }); cv.addEventListener("pointermove", e => { if (!drag) return; vy = (e.clientX - lx) * .012; vx = (e.clientY - ly)
+                    * .012; lx = e.clientX; ly = e.clientY }); const up = () => { drag = false; cv.style.cursor = "grab" }; cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up); addEventListener("pointermove", e => { if (e.pointerType
+                    === "mouse") { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5 } }); addEventListener("resize", () => R.setSize(host.clientWidth, host.clientWidth, false)); new IntersectionObserver(e => vis = e[0].isIntersecting).observe(host);
+                    (function tick() { requestAnimationFrame(tick); if (!vis) return; tt += .016; ball.rotation.y += (RM ? 0 : .008) + vy; ball.rotation.x += vx; vy *= .94; vx *= .94; ball.position.y = Math.sin(tt * 1.2) * .15; shadow.scale.setScalar(1
+                    - Math.sin(tt * 1.2) * .05); if (!RM) spin.rotation.y += .007; plates.forEach((m, i) => { m.position.y = Math.sin(tt * 1.3 + i * 1.7) * .25; m.rotation.z = Math.sin(tt + i) * .08 }); cam.position.x += (mx * 4 - cam.position.x) * .06;
+                    cam.position.y += (1.2 - my * 3 - cam.position.y) * .06; cam.lookAt(0, 0, 0); R.render(sc, cam); glRes() })(); } if (typeof THREE !== "undefined") initGL(); else { const sj = document.createElement("script"); sj.src = "https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js";
+                    sj.onload = initGL; sj.onerror = () => glRes(); document.head.appendChild(sj) } /* belt */ const words = SITE.belt_words; const one = words.map(w => `<span>${w}<i></i></span>`).join(""); $("#track").innerHTML = one + one + one + one;
+                    /* portofolio */ const BODY = "M60 20 85 10Q100 30 115 10L140 20 190 55 168 95 150 82V205Q100 216 50 205V82L32 95 10 55Z"; const PAT = { stripe: a => `
+                    <path d="M55 0h20v220H55zM95 0h20v220H95zM135 0h20v220h-20z" fill="${a}" opacity=".9"
+                    />`, slash: a => `
+                    <path d="M-20 200 120 0h30L10 220zM40 220 180 20h30L70 220z" fill="${a}" opacity=".9" />`, chevron: a => `
+                    <path d="M0 90l100 40 100-40v26l-100 40L0 116zM0 150l100 40 100-40v20l-100 40L0 170z" fill="${a}" opacity=".9" />`, wave: a => `
+                    <path d="M0 100q25-24 50 0t50 0 50 0 50 0v24q-25-24-50 0t-50 0-50 0-50 0zM0 150q25-24 50 0t50 0 50 0 50 0v24q-25-24-50 0t-50 0-50 0-50 0z" fill="${a}" opacity=".9" />` }; const jersey = (w, i) => { const txt = w.b === "#f4f2f1" ? "#14151a" : "#fff"; return `<svg viewBox="0 0 200 220" role="img" aria-label="Desain ${w.t}"><defs><clipPath id="c${i}"><path d="${BODY}"/></clipPath></defs><path d="${BODY}" fill="${w.b}"/><g clip-path="url(#c${i})">${PAT[w.p](w.a)}</g><path d="M85 10Q100 30 115 10" fill="none" stroke="${w.a}" stroke-width="5" stroke-linecap="round"/><text x="100" y="170" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="${w.n.length>1?50:62}" fill="${txt}" stroke="${w.b}" stroke-width="4" paint-order="stroke">${w.n}</text></svg>`
+                    }; const PH = '
+                    <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg><span>Foto karya</span></div>';
+                    const PCATS = [{ k: "logo", n: "Logo" }, { k: "grafis", n: "Desain grafis" }, { k: "jersey", n: "Desain jersey" }]; const catName = k => PCATS.find(c => c.k === k).n; const grid = $("#grid"), filters = $("#filters"); grid.innerHTML
+                    = WORKS.map((w, i) => `
+                    <article class="work" data-c="${w.c}" data-k="${w.k}">
+                        <div class="stage">${w.img?`<img src="${w.img}" alt="Desain ${w.t}" loading="lazy" draggable="false">`:PH}</div>
+                        <div class="meta">
+                            <h3>${w.t}</h3>
+                            <p>${catName(w.c)}</p>
+                        </div>
+                    </article>`).join(""); function setFilter(k){grid.scrollLeft=0;requestAnimationFrame(updP);$("#empty").hidden=WORKS.some(w=>k==="all"||w.c===k||w.k===k); $$("#filters button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k)); $$(".work").forEach((e,i)=>{const
+                    show=k==="all"||e.dataset.c===k||e.dataset.k===k;e.hidden=!show; if(show){e.style.animation="none";void e.offsetWidth;e.style.animation="";e.style.animationDelay=(i%6)*60+"ms"}}); } filters.innerHTML=[{k:"all",n:"Semua"},...PCATS].map(c=>`
+                    <button type="button" data-k="${c.k}" aria-pressed="${c.k===" all "}">${c.n}<span>${c.k==="all"?WORKS.length:WORKS.filter(w=>w.c===c.k).length}</span></button>`).join(""); filters.onclick=e=>{const b=e.target.closest("button");if(b)setFilter(b.dataset.k)};
+                    $$(".work").forEach(el=>{ el.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return; const r=el.getBoundingClientRect(); el.style.setProperty("--mx",(e.clientX-r.left)/r.width*100+"%");el.style.setProperty("--my",(e.clientY-r.top)/r.height*100+"%")});
+                    }); /* kategori */ $("#cats").innerHTML=CATS.map(c=>`
+                    <button type="button" class="cat" data-k="${c.k}">${svgI(c.i)}<div><h3>${c.n}</h3><small>${c.d}</small></div><em>${c.count} karya</em></button>`).join(""); $("#cats").onclick=e=>{const b=e.target.closest(".cat");if(!b)return;setFilter(b.dataset.k);goTo($("#portofolio"))};
+                    /* kontak & sosmed */ $("#socials").innerHTML=SOCIALS.map(s=>`
+                    <a href="${s.u}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.p}</svg>${s.n}</a>`).join(""); $("#jenis").innerHTML=CATS.map(c=>`
+                    <option>${c.n}</option>`).join("")+"
+                    <option>Lainnya</option>"; const wa=t=>`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(t)}`; $$(".wa-link").forEach(a=>a.href=wa(`Halo ${BRAND}, saya ingin konsultasi desain sportswear.`)); $("#wa-form").onsubmit=e=>{e.preventDefault();const
+                    f=new FormData(e.target); window.open(wa(`Halo ${BRAND}, saya ${f.get("nama")}.\nSaya butuh desain: ${f.get("jenis")}.\n${f.get("pesan")||""}`.trim()),"_blank","noopener");$("#fhint").textContent="WhatsApp dibuka di tab baru. Jika
+                    tidak terbuka, izinkan pop-up lalu kirim ulang."}; /* nav */ const nav=$("#nav"),burger=$("#burger"); function setNav(o){nav.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Tutup
+                    menu":"Buka menu")} burger.onclick=()=>setNav(!nav.classList.contains("open")); $("#menu").onclick=()=>setNav(false); document.addEventListener("pointerdown",e=>{if(!nav.contains(e.target))setNav(false)}); addEventListener("keydown",e=>{if(e.key==="Escape")setNav(false)});
+                    addEventListener("resize",()=>{if(innerWidth>900)setNav(false)}); /* detail karya + tombol Lihat di Instagram */ const lb=$("#lb");let lastF=null,lbT=0; function openLB(i){const w=WORKS[i];lastF=document.activeElement; $("#lbm").innerHTML=(w.img?`
+                    <img src="${w.img}" alt="Desain ${w.t}">`:PH)+`<a class="lb-ig" href="${w.ig||SOCIALS[0].u}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${SOCIALS[0].p}</svg><span>Lihat di Instagram</span></a>`;
+                    $("#lbt").textContent=w.t;$("#lbc").textContent=catName(w.c); clearTimeout(lbT);lb.classList.remove("out");lb.hidden=false;document.body.style.overflow="hidden";lenis&&lenis.stop();$(".lb-x").focus()} function closeLB(){if(lb.hidden)return;lb.classList.add("out");document.body.style.overflow="";lenis&&lenis.start();if(lastF)lastF.focus();lbT=setTimeout(()=>{lb.hidden=true;lb.classList.remove("out")},260)}
+                    $$(".work").forEach(el=>{el.tabIndex=0;el.setAttribute("role","button")}); grid.addEventListener("click",e=>{const el=e.target.closest(".work");if(el)openLB([...grid.children].indexOf(el))}); grid.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key==="
+                    ")&&e.target.classList.contains("work")){e.preventDefault();e.target.click()}}); lb.addEventListener("click",e=>{if(e.target.closest(".lb-x")||e.target.classList.contains("lb-back"))closeLB()}); addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.hidden)closeLB()});
+                    lb.addEventListener("keydown",e=>{if(e.key!=="Tab")return;const f=[...lb.querySelectorAll("button,a")],a=f[0],z=f[f.length-1]; if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}});
+                    /* panah portofolio */ const pth=$("#pthumb"),pp=$("#pprev"),pn=$("#pnext"); function updP(){const w=grid.scrollWidth,c=grid.clientWidth,l=grid.scrollLeft; pth.style.width=Math.min(100,c/w*100)+"%";pth.style.left=(l/w*100)+"%";pp.disabled=l
+                    <4;pn.disabled=l+c>=w-4} const stepP=()=>{const e=grid.querySelector(".work:not([hidden])");return e?e.offsetWidth+(parseFloat(getComputedStyle(grid).columnGap)||14):300}; pp.onclick=()=>grid.scrollBy({left:-stepP(),behavior:"smooth"}); pn.onclick=()=>grid.scrollBy({left:stepP(),behavior:"smooth"});
+                        grid.addEventListener("scroll",updP,{passive:true});addEventListener("resize",updP);updP(); /* testimoni (DATA CONTOH, ganti dengan testimoni klien asli) */ const STARP="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5
+                        9.4l6.6-.9z"; let ti=0; $("#tpick").innerHTML=TESTI.map((d,i)=>`
+                        <button type="button" class="tp" role="tab" data-i="${i}"><i>${d.img?`<img src="${d.img}" alt="" style="width:100%;height:100%;border-radius:50%;object-fit:cover">`:d.n.split(" ").map(w=>w[0]).slice(0,2).join("")}</i><div><b>${d.n}</b><span>${d.r}</span></div></button>`).join("");
+                        function showT(i){ti=i;const d=TESTI[i],st=$("#stars"),c=$("#tc"); st.innerHTML=[1,2,3,4,5].map(k=>`
+                        <svg class="st${k<=d.s?" on ":" "}" style="--i:${k}" viewBox="0 0 24 24" aria-hidden="true"><path d="${STARP}"/></svg>`).join("")+`<b>${d.s.toFixed(1)}</b>`; st.setAttribute("aria-label",`Rating ${d.s} dari 5`); $("#tbq").textContent=d.q;$("#tn").textContent=d.n;$("#tr").textContent=d.r;
+                        c.classList.remove("fade");st.classList.remove("go");void c.offsetWidth;c.classList.add("fade");st.classList.add("go"); const bs=$$(".tp");bs.forEach((b,k)=>b.setAttribute("aria-selected",k===i)); const p=$("#tpick");if(p.scrollWidth>p.clientWidth)p.scrollTo({left:bs[i].offsetLeft-20,behavior:"smooth"})}
+                        $("#tpick").onclick=e=>{const b=e.target.closest(".tp");if(b)showT(+b.dataset.i)}; $("#tpick").addEventListener("animationend",e=>{if(e.animationName==="prog")showT((ti+1)%TESTI.length)}); showT(0); $("#yr").textContent=new Date().getFullYear();
+                        /* menu aktif mengikuti scroll + reveal bertahap portofolio */ const navSpyL=$$("#menu a[href^='#']"); const navSpy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navSpyL.forEach(a=>a.getAttribute("href")==="#"+e.target.id?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"))}),{rootMargin:"-45%
+                        0px -50% 0px"}); ["tentang","portofolio","kategori","testimoni","kontak"].forEach(id=>{const el=document.getElementById(id);if(el)navSpy.observe(el)}); new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){grid.classList.add("in");o.disconnect()}}),{threshold:.1}).observe(grid);
+                        $$(".work").forEach((el,i)=>el.style.setProperty("--n",i%6)); document.title=BRAND+" – Desain Grafis Sportswear"; document.documentElement.style.setProperty("--brand",JSON.stringify(BRAND.toUpperCase())); $$(".bn").forEach(e=>e.textContent=BRAND);
+                        $$(".logo").forEach(a=>{a.setAttribute("aria-label",BRAND); a.innerHTML=LOGO?`
+                        <img src="${LOGO}" alt="Logo ${BRAND}" class="logo-img">`:`<span class="lg-ph" aria-hidden="true">LOGO</span>${BRAND.toUpperCase()}`}); /* pointer unik: bola yang menggelinding + ekor kecepatan crimson */ if(matchMedia("(hover:hover)
+                        and (pointer:fine)").matches){ document.documentElement.classList.add("cur"); const BALL='<svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="#f3f1f0" stroke="#14151a" stroke-width="1.5"/><polygon points="16,10 21.7,14.1 19.5,20.8 12.5,20.8 10.3,14.1" fill="#e10b2c"/><path d="M16 10V2M21.7 14.1l7.3-2.4M19.5 20.8l4.5 6.2M12.5 20.8l-4.5 6.2M10.3 14.1l-7.3-2.4" stroke="#14151a" stroke-width="1.5" fill="none"/></svg>';
+                        const mk=c=>{const d=document.createElement("div");d.className=c;document.body.appendChild(d);return d}; const N=7,tr=[...Array(N)].map((_,i)=>{const d=mk("cu trl");d.style.cssText=`--d:${15-i*1.8}px;opacity:${.6-i*.08}`;return
+                        d}); const cu=mk("cu"),sc=document.createElement("div");sc.className="sc";sc.innerHTML=BALL;cu.appendChild(sc); const pts=[...Array(N+1)].map(()=>({x:-100,y:-100}));let cx=-100,cy=-100,ang=0; addEventListener("pointermove",e=>{cx=e.clientX;cy=e.clientY});
+                        addEventListener("pointerdown",()=>cu.classList.add("dn"));addEventListener("pointerup",()=>cu.classList.remove("dn")); document.addEventListener("pointerover",e=>{cu.classList.toggle("hov",!!e.target.closest("a,button,.work,.cat,canvas,[data-mag]"));cu.classList.toggle("hid",!!e.target.closest("input,textarea"))});
+                        (function loop(){const h=pts[0],dx=cx-h.x;h.x+=dx*.4;h.y+=(cy-h.y)*.4;if(!RM)ang+=dx*1.6; for(let i=1;i
+                        <=N;i++){pts[i].x+=(pts[i-1].x-pts[i].x)*.38;pts[i].y+=(pts[i-1].y-pts[i].y)*.38} cu.style.transform=`translate(${h.x}px,${h.y}px)`;sc.firstChild.style.transform=`rotate(${ang}deg)`;
+                            tr.forEach((d,i)=>d.style.transform=`translate(${pts[i+1].x}px,${pts[i+1].y}px)`); requestAnimationFrame(loop)})(); } /* animasi: pecah kata, reveal, counter, progress, magnetic */ $$("[data-split]").forEach(el=>{const t=el.textContent.trim();el.setAttribute("aria-label",t);
+                            el.innerHTML=t.split(/\s+/).map((w,i)=>`
+                            <span class="w" aria-hidden="true"><span style="--d:${i*70}ms">${w}</span></span>`).join(" ")}); function count(el){const to=+el.dataset.to;if(RM){el.textContent=to;return} const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p
+                            <1)requestAnimationFrame(f)})(t0)}
+                                const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return; e.target.classList.add("in");e.target.querySelectorAll("[data-to]").forEach(count);io.unobserve(e.target)}),{threshold:.2}); $$("[data-split],.rv").forEach(el=>{if(!el.hasAttribute("data-now"))io.observe(el)});
+                                /* animasi pembuka hero dijalankan oleh finishL() setelah loader selesai */ const bar=$("#bar"); addEventListener("scroll",()=>{const h=document.documentElement;bar.style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`},{passive:true});
+                                $$("[data-mag]").forEach(b=>{ b.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||RM)return;const r=b.getBoundingClientRect(); b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.3}px)`});
+                                b.addEventListener("pointerleave",()=>b.style.transform=""); });
     </script>
 </body>
 

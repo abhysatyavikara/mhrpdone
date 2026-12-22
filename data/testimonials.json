@@ -1,0 +1,39 @@
+{
+  "testimonials": [
+    {
+      "name": "Hafiz",
+      "role": "Owner Easy Studio Id",
+      "rating": 5,
+      "quote": "MHRP Sport Designer, punya branding bagus dan design bagus, semoga bisa terus berkembang.",
+      "photo": ""
+    },
+    {
+      "name": "Azhar",
+      "role": "streamer mlbb",
+      "rating": 5,
+      "quote": "Designnya bagus, hargannya ramah. salut buat mhrp sport designer. teruslah berkarya",
+      "photo": ""
+    },
+    {
+      "name": "R. Asyraf ",
+      "role": "Enterpreneur",
+      "rating": 5,
+      "quote": "Mantap buat mhrp sport designer, saya pribadi berterimakasih banyak atas layanannya,sukses terus.",
+      "photo": ""
+    },
+    {
+      "name": "Bayhaqi",
+      "role": "Rakyat biasa",
+      "rating": 5,
+      "quote": "Makasih ya mhrp sport design, ditanya berapa bintang, saya kasih bintang 5",
+      "photo": ""
+    },
+    {
+      "name": "khoelul huda",
+      "role": "Guru",
+      "rating": 5,
+      "quote": "Designya bagus dan pengerjaannya cepet, responnya juga fast respon, pokonya bagus dan sukses terus",
+      "photo": ""
+    }
+  ]
+}

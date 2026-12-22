@@ -1,0 +1,58 @@
+{
+  "brand": "MHRP SportDesigner",
+  "logo": "images/logo.png",
+  "wa_number": "6282117717254",
+  "hero_title": "SPORTS DESIGN YANG MEMBAWA IDENTITAS TIM",
+  "hero_text": "Kami merancang jersey, apparel, dan identitas visual yang merepresentasikan karakter setiap tim, klub, dan komunitas olahraga.",
+  "about_title": "Desain yang berangkat dari karakter setiap tim.",
+  "about_text": "Setiap tim punya warna, karakter, dan identitasnya sendiri. Kami menerjemahkan hal tersebut ke dalam desain jersey dan apparel yang sesuai dengan kebutuhan tim. Mulai dari pemilihan warna, pola, penempatan logo, hingga persiapan file untuk produksi.",
+  "stats": [
+    {
+      "value": 80,
+      "suffix": "+",
+      "label": "klien"
+    },
+    {
+      "value": 100,
+      "suffix": "+",
+      "label": "karya"
+    }
+  ],
+  "portfolio_title": "Beberapa desain yang pernah kami kerjakan.",
+  "portfolio_lead": "Lihat berbagai eksplorasi desain jersey, logo, dan grafis yang kami kerjakan. Setiap karya memiliki pendekatan visual dan karakter yang berbeda.",
+  "belt_words": [
+    "Jersey",
+    "Sepak bola",
+    "Futsal",
+    "Logo klub",
+    "Desain grafis",
+    "Sublimasi",
+    "Identitas klub"
+  ],
+  "kategori_title": "Desain untuk kebutuhan olahraga.",
+  "kategori_lead": "Klik kategori di bawah untuk melihat karya kami di portofolio.",
+  "testimoni_title": "Cerita dari mereka yang pernah bekerja bersama kami.",
+  "kontak_title": "Punya Rencana Desain untuk Tim Anda?",
+  "kontak_lead": "Isi informasi singkat mengenai kebutuhan desain Anda. Kami akan menerima detailnya melalui WhatsApp.",
+  "categories": [
+    {
+      "key": "bola",
+      "name": "Sepak bola/futsal",
+      "icon": "soccer",
+      "count_label": "100+",
+      "description": "Jersey kandang, tandang, dan kiper dengan pola khas klub."
+    }
+  ],
+  "socials": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTA0MjkwOTIyMDcxODQ3?story_media_id=4040189131673190460_62577023189&bqrl=MWlwOXF4NHVpaGpvNQ==",
+      "icon": "instagram"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@mhrp.sportdesigne?_r=1&_t=ZS-9BazN8oY9Zd",
+      "icon": "tiktok"
+    }
+  ]
+}

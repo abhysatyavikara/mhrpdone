@@ -4,127 +4,109 @@
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday18.jpg",
-      "instagram": ""
+      "image": "images/matchday18.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday17.jpg",
-      "instagram": ""
+      "image": "images/matchday17.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday16.jpg",
-      "instagram": ""
+      "image": "images/matchday16.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday15.jpg",
-      "instagram": ""
+      "image": "images/matchday15.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday14.jpg",
-      "instagram": ""
+      "image": "images/matchday14.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday13.jpg",
-      "instagram": ""
+      "image": "images/matchday13.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday12.jpg",
-      "instagram": ""
+      "image": "images/matchday12.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday11.jpg",
-      "instagram": ""
+      "image": "images/matchday11.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday10.jpg",
-      "instagram": ""
+      "image": "images/matchday10.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday9.jpg",
-      "instagram": ""
+      "image": "images/matchday9.jpg"
     },
     {
       "title": "Matchday ",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday8.jpg",
-      "instagram": ""
+      "image": "images/matchday8.jpg"
     },
     {
       "title": "Matchday ",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday7.jpg",
-      "instagram": ""
+      "image": "images/matchday7.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday6.jpg",
-      "instagram": ""
+      "image": "images/matchday6.jpg"
     },
     {
       "title": "Matchday ",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday5.jpg",
-      "instagram": ""
+      "image": "images/matchday5.jpg"
     },
     {
       "title": "Matchday",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday4.jpg",
-      "instagram": ""
+      "image": "images/matchday4.jpg"
     },
     {
       "title": "Matchday ",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday3.jpg",
-      "instagram": ""
+      "image": "images/matchday3.jpg"
     },
     {
       "title": "Matchday ",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday2.jpg",
-      "instagram": ""
+      "image": "images/matchday2.jpg"
     },
     {
       "title": "Matchday ",
       "type": "grafis",
       "sport": "bola",
-      "image": "images/matchday1.jpg",
-      "instagram": ""
+      "image": "images/matchday1.jpg"
     },
     {
       "title": "Batavia FC",
@@ -188,6 +170,13 @@
       "sport": "bola",
       "image": "images/jersey3.jpeg",
       "instagram": "https://www.instagram.com/p/DdNidVbk-Nv/?avpt=dHRtYXUxcjFscWQy"
+    },
+    {
+      "title": "test",
+      "type": "jersey",
+      "sport": "style",
+      "image": "images/Brown “Where Hope Grows” Graphic T-Shirt (1).png",
+      "instagram": "https://yfauzan.my.id"
     }
   ]
 }
